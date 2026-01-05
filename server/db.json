@@ -1,0 +1,85 @@
+{
+    "students": [
+        {
+            "id": "ST001",
+            "password": "$2b$10$a6WH6hL.PWYTEahzvhLefOSS5To6.YFqe6vgBoKdCBEtZ1T075b.G",
+            "name": "Arjun Sharma",
+            "class": "10th",
+            "batch": "Top Batch",
+            "subjects": [
+                "Maths",
+                "Science",
+                "English"
+            ],
+            "attendance": 85,
+            "results": [
+                {
+                    "testName": "Weekly Test 1",
+                    "date": "2024-01-15",
+                    "subjects": {
+                        "Maths": 45,
+                        "Science": 42,
+                        "English": 38
+                    },
+                    "total": 125,
+                    "maxMarks": 150,
+                    "percentage": 83.3,
+                    "grade": "A",
+                    "feedback": "Good performance, need to improve in English."
+                },
+                {
+                    "testName": "Weekly Test 2",
+                    "date": "2024-01-22",
+                    "subjects": {
+                        "Maths": 48,
+                        "Science": 44,
+                        "English": 40
+                    },
+                    "total": 132,
+                    "maxMarks": 150,
+                    "percentage": 88,
+                    "grade": "A+",
+                    "feedback": "Excellent improvement!"
+                }
+            ],
+            "notes": [
+                {
+                    "subject": "Maths",
+                    "title": "Trigonometry Basics",
+                    "link": "/dummy-pdf.pdf"
+                },
+                {
+                    "subject": "Science",
+                    "title": "Chemical Reactions",
+                    "link": "/dummy-pdf.pdf"
+                }
+            ],
+            "answerSheets": [
+                {
+                    "testName": "Weekly Test 1",
+                    "link": "/dummy-sheet.pdf"
+                }
+            ]
+        },
+        {
+            "id": "ST002",
+            "password": "$2b$10$n3ktB8TlDvsQhZz0p45V1eYZWddTB3sdO/RksLYcXtmtazVKY5JAK",
+            "name": "shashwat",
+            "class": "9",
+            "batch": "Alpha",
+            "subjects": [
+                "physics"
+            ],
+            "attendance": 0,
+            "results": [],
+            "notes": [],
+            "answerSheets": []
+        }
+    ],
+    "admins": [
+        {
+            "username": "admin",
+            "password": "$2b$10$Gj3hw/UFi5FSB4SRKNWzm.SSVZ2TfBOu/xqr7uOSzxsywTHZf.oou"
+        }
+    ]
+}

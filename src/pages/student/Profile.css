@@ -1,0 +1,111 @@
+.profile-container {
+    max-width: 900px;
+    margin: 0 auto;
+    color: #fff;
+}
+
+.section-title {
+    color: #10b981;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #222;
+    padding-bottom: 0.5rem;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background-color: #111;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    border: 1px solid #222;
+}
+
+.profile-avatar-large {
+    width: 100px;
+    height: 100px;
+    background-color: #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #10b981;
+    border: 2px solid #10b981;
+}
+
+.profile-info-main h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.8rem;
+}
+
+.student-id {
+    color: #888;
+    margin: 0;
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+.profile-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.detail-card {
+    background-color: #111;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid #222;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.detail-card:hover {
+    transform: translateY(-2px);
+    border-color: #333;
+}
+
+.icon-wrapper {
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.detail-content h4 {
+    margin: 0 0 0.5rem 0;
+    color: #ccc;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-content p {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tag {
+    background-color: #222;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    color: #ddd;
+}
+
+.highlight-text {
+    color: #10b981;
+    font-size: 1.4rem !important;
+    font-weight: bold !important;
+}

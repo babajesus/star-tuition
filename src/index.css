@@ -1,0 +1,108 @@
+:root {
+  --primary-color: #10B981;
+  /* Emerald Green */
+  --secondary-color: #10B981;
+  /* Emerald Green */
+  --text-color: #CFCFCF;
+  /* Soft Gray */
+  --bg-color: #0E0E0E;
+  /* Deep Black */
+  --light-bg: #18181b;
+  /* Zinc-900 */
+  --heading-color: #F9FAF7;
+  /* Warm Ivory */
+  --white: #FFFFFF;
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  /* text-align: center; Removed as requested */
+  width: fit-content;
+  min-width: 0;
+  padding: 0 10px;
+  /* Prevent text touching edges on mobile */
+  margin: 0 auto 3rem auto !important;
+  /* Center the block itself */
+  font-size: 1.1rem;
+  color: #9ca3af;
+  display: block;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: #3151b5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(65, 105, 225, 0.3);
+}
+
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background-color: #e6c200;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
